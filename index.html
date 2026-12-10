@@ -1,9 +1,9 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Our team · To-do</title>
+    <title>Our team To-do</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -18,15 +18,25 @@
         <p class="kicker">Team board</p>
         <h1>
           <label class="sr-only" for="team-name">Team name</label>
-          <input id="team-name" class="team-name" type="text" maxlength="40" spellcheck="false" />
+          <input
+            id="team-name"
+            class="team-name"
+            type="text"
+            maxlength="40"
+            spellcheck="false"
+          />
         </h1>
-        <p class="lede" id="summary">Open tasks for the people on this board.</p>
+        <p class="lede" id="summary">
+          Open tasks for the people on this board.
+        </p>
       </header>
 
       <section class="members" aria-labelledby="members-label">
         <div class="members-bar">
           <h2 id="members-label">Teammates</h2>
-          <button type="button" id="add-member" class="add-member">Add teammate</button>
+          <button type="button" id="add-member" class="add-member">
+            Add teammate
+          </button>
         </div>
         <ul id="member-list" class="member-list"></ul>
       </section>
@@ -36,8 +46,12 @@
           <h2 id="board-label">Tasks</h2>
           <div class="filters" role="group" aria-label="Filter tasks">
             <button type="button" class="filter" data-filter="all">All</button>
-            <button type="button" class="filter" data-filter="open">Open</button>
-            <button type="button" class="filter" data-filter="done">Done</button>
+            <button type="button" class="filter" data-filter="open">
+              Open
+            </button>
+            <button type="button" class="filter" data-filter="done">
+              Done
+            </button>
           </div>
         </div>
 
