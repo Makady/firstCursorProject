@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Our team · To-do</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,680&family=Outfit:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="mast">
+        <p class="kicker">Team board</p>
+        <h1>
+          <label class="sr-only" for="team-name">Team name</label>
+          <input id="team-name" class="team-name" type="text" maxlength="40" spellcheck="false" />
+        </h1>
+        <p class="lede" id="summary">Open tasks for the people on this board.</p>
+      </header>
+
+      <section class="members" aria-labelledby="members-label">
+        <div class="members-bar">
+          <h2 id="members-label">Teammates</h2>
+          <button type="button" id="add-member" class="add-member">Add teammate</button>
+        </div>
+        <ul id="member-list" class="member-list"></ul>
+      </section>
+
+      <section class="board" aria-labelledby="board-label">
+        <div class="board-bar">
+          <h2 id="board-label">Tasks</h2>
+          <div class="filters" role="group" aria-label="Filter tasks">
+            <button type="button" class="filter" data-filter="all">All</button>
+            <button type="button" class="filter" data-filter="open">Open</button>
+            <button type="button" class="filter" data-filter="done">Done</button>
+          </div>
+        </div>
+
+        <form id="add-form" class="add-form">
+          <label class="sr-only" for="task-title">New task</label>
+          <input
+            id="task-title"
+            name="title"
+            type="text"
+            maxlength="140"
+            placeholder="Add a task for the team"
+            required
+            autocomplete="off"
+          />
+          <label class="sr-only" for="task-assignee">Assign to</label>
+          <select id="task-assignee" name="assignee"></select>
+          <button type="submit">Add</button>
+        </form>
+
+        <ul id="task-list" class="task-list"></ul>
+        <p id="empty" class="empty" hidden>Nothing in this view.</p>
+      </section>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
